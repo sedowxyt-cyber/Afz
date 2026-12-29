@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">SOS Ops</string>
+    <string name="header_brand_title">SOS OPS</string>
+    <string name="header_brand_subtitle">DATA LOADER</string>
+    <string name="cd_runtime_info">View runtime requirements</string>
+    <string name="cd_hero_banner">SOS Ops command deck hero artwork</string>
+    <string name="cd_empty_archive_art">Empty tactical game data cartridge slot</string>
+
+    <string name="status_chip_awaiting">AWAITING DATA</string>
+    <string name="status_chip_validating">VALIDATING</string>
+    <string name="status_chip_ready">PACKAGE MOUNTED</string>
+    <string name="status_chip_error">CHECK REQUIRED</string>
+
+    <string name="status_no_data">No game data imported</string>
+    <string name="status_no_data_hint">Select a .ZIP game data package (up to 2.00 GB) to register it for launch.</string>
+    <string name="status_importing">Validating selected archive…</string>
+    <string name="status_scanning_zip">Inspecting ZIP entries…</string>
+    <string name="status_error_not_zip">Please select a ZIP file.</string>
+    <string name="status_error_size">File size unavailable or above 2 GB.</string>
+    <string name="status_error_failed">Import failed: %1$s</string>
+    <string name="status_error_stale">Saved package is no longer accessible. Please import again.</string>
+    <string name="status_imported_format">Imported: %1$s\nSize: %2$.2f MB</string>
+    <string name="status_runtime_required">Compatible game runtime required.</string>
+
+    <string name="action_import_game_data">IMPORT GAME DATA</string>
+    <string name="action_replace_game_data">REPLACE PACKAGE</string>
+    <string name="action_start_game">START GAME</string>
+    <string name="action_inspect_archive">Inspect Contents</string>
+    <string name="action_rescan_archive">Re-verify</string>
+    <string name="action_clear_package">Clear</string>
+    <string name="action_dismiss">Close</string>
+
+    <string name="label_archive_slot">DATA PACKAGE</string>
+    <string name="label_file_size">SIZE</string>
+    <string name="label_size_limit_usage">%1$s of 2.00 GB limit</string>
+    <string name="label_entries">ENTRIES</string>
+    <string name="label_uncompressed">UNCOMPRESSED</string>
+    <string name="label_permission">ACCESS</string>
+    <string name="label_permission_persisted">Persisted</string>
+    <string name="label_permission_session">Session only</string>
+    <string name="label_top_folders">TOP-LEVEL</string>
+    <string name="label_scan_truncated">Preview capped at first %1$d entries</string>
+    <string name="label_scan_failed">Metadata preview unavailable for this archive.</string>
+    <string name="label_zero_entries">Archive contains 0 entries.</string>
+
+    <string name="footer_saf">ZERO-PERMISSION SAF</string>
+    <string name="footer_max_size">MAX 2.00 GB</string>
+    <string name="footer_format">.ZIP ARCHIVE</string>
+
+    <string name="sheet_archive_title">Archive Contents</string>
+    <string name="sheet_archive_subtitle">%1$d entries detected (%2$s uncompressed)</string>
+    <string name="sheet_archive_empty">No readable entries found in this ZIP file.</string>
+    <string name="sheet_archive_filter_hint">Filter files or folders…</string>
+
+    <string name="sheet_runtime_title">Compatible Runtime Required</string>
+    <string name="sheet_runtime_body">Your game data archive is registered and validated, but launching SOS Ops requires a compatible native game runtime installed on this device.</string>
+    <string name="sheet_runtime_security_note">For device security, this loader only reads archive metadata and never extracts or executes external code binaries.</string>
+    <string name="check_format">ZIP archive format</string>
+    <string name="check_size">Size within 2.00 GB limit</string>
+    <string name="check_access">Document read access</string>
+    <string name="check_runtime">Compatible game runtime</string>
+    <string name="check_state_ready">Verified</string>
+    <string name="check_state_required">Required</string>
+    <string name="check_state_missing">Pending</string>
+    <string name="cd_clear_filter">Clear filter</string>
+    <string name="cd_remove_package">Remove imported package</string>
+</resources>
